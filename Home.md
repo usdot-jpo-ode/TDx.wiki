@@ -6,4 +6,4 @@ The USDOT's ITS JPO and FHWA are collaborating to extend the success of the Work
 * For more information, or to sign up for the email list, please email AVDX@dot.gov.
 
 ## Meeting Records
-* 2023-2-23: Stakeholder Kickoff Meeting: minutes, [slides](https://public.huddle.com/b/ogaROY/index.html), [recording](https://public.huddle.com/b/wGYYkW/index.html) 
+* 2023-2-23: Stakeholder Kickoff Meeting: [minutes](https://github.com/usdot-jpo-ode/TDx/wiki/Traffic-Incident-Stakeholder-Kickoff-meeting,-2-23-2023), [slides](https://public.huddle.com/b/ogaROY/index.html), [recording](https://public.huddle.com/b/wGYYkW/index.html) 
