@@ -14,16 +14,12 @@ The recording of this meeting is available [here](https://public.huddle.com/b/gW
 * Learn about currently available and forthcoming WZDx data feeds
 
 ### Agenda
-* Sign-in and Welcome – WZDWG Co-Chairs
-* WZDx Updates & News - WZDWG Co-Chairs
-* Connected Work Zones and WZDx into the Future - USDOT Leadership
-* Specification Update Subgroup Report-Out – Specification Update Co-Chairs
-* Specification Extension Subgroup Report-Out – Specification Extension Co-Chairs
-* Scheduled Break
-* Smart Work Zone Subgroup Report-Out – SWZ Co-Chairs
-* Worker Presence Subgroup Report-Out – WP Co-Chairs
-* Technical Assistance Subgroup Report-Out – TA Co-Chairs
-* Announcements, Next STeps and Q&A – WZDWG Co-Chairs
+* Welcome and meeting goals
+* FHWA project update
+* Connected Work Zone Standardization update
+* Review of preliminary research findings
+* Participant feedback and discussion
+* Conclusion and next steps
 
 ## Discussion Summary
 
