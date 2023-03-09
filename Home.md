@@ -1,4 +1,4 @@
-# Traffic Incident Management Data Exchange (TIMDx) Project
+# Traffic Incident Data Exchange (InDx) Project
 The USDOT's ITS JPO and FHWA are collaborating to extend the success of the Work Zone Data Exchange model to additional types of roadway data to improve safety and efficiency of our transportation system. The aim of this effort is to increase the safety of the traveling public through the production of consistent incident and emergency response data feeds from state and local agencies across the country.
 
 ## Announcements
