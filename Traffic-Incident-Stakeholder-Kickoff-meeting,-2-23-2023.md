@@ -25,6 +25,40 @@ The recording of this meeting is available [here](https://public.huddle.com/b/wG
 * Poll on demographics results:
   * Half state and local agencies; contractor or software developer was next highest category
   * Most attendees had participated in WZDWG activities, although there were new participants across almost all stakeholder types.
+* Connected work zone standardization 
+  * WZDx’s work zone feed and device feed are complete as of v4.2
+  * The consortium will develop a standard based on WZDx. Murat invited stakeholders to participate.
+* Managing Disruptions – this will be a series of closely interconnected data exchanges. 
+  * Traffic Incident Management (TIM) is the first priority. 
+  * Emergency response is the next priority and will be closely connected to TIM.
+  * Other priorities in the pipeline:
+	* Weather-related traffic management
+	* Special events
+	* Evacuation management
+  * USDOT is seeking input on this prioritization, combinations, and concurrent development of specifications (understanding the dependencies). 
+  * Process overview – modeled on WZDx
+  * ITS JPO and FHWA did a lot of research to see where there was a need in this area, and some of the challenges that they described that are posed by TIM data include topics such as real-time updates, the accuracy of crowdsourced data, being able to validate any data received, the need to reach beyond TMCs for comprehensive data sets, and the communication between stakeholders. 
+  * Along with internal research, USDOT also spoke to external stakeholders, and has heard that there are similarities between TIM data and what we collected for WZDx.
+	* There is a similarity between the data producers and users, as well as the use case and required data elements. 
+  * Potential challenges include the unplanned nature of a TIM event, many of these incidents have bidirectional impacts, and some may have the same start and end locations. There is a possibility of receiving many generation points and a need to pinpoint which is the most accurate for that event, and the need for instant clearance data – not just when the incident starts, but when the instant cleared and the roadway can be reopened. 
+* Polls:
+  * What are your main sources of TIM data? (Select up to 3). Results summary:
+	* ATMS is largest data source (60%)
+	* State traffic crash reports (46%)
+	* Computer-aided dispatch (CAD) systems or similar systems (36%)
+	* Local TMCs (34%)
+	* Probe data (31%)
+	* Crowdsource data from navigation applications (30%)
+	* Medical or fire emergency responder (19%)
+	* Social media (19%)
+	* Safety system patrol logs (16%)
+	* Automatic vehicle location (12%)
+  * Does your organization currently share TIM data? Yes or no.
+	* Yes (76%)
+	* No (24%)
+	* As expected, almost all State/Local DOT attendees shared TIM data, but TIM data sharing was less common among stakeholders who identified as Contractor/Software Developers and Data Broker/Aggregators.
+
+
 
 
 ### WZDx Updates & News
