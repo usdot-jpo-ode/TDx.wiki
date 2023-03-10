@@ -57,6 +57,32 @@ The recording of this meeting is available [here](https://public.huddle.com/b/wG
 	* Yes (76%)
 	* No (24%)
 	* As expected, almost all State/Local DOT attendees shared TIM data, but TIM data sharing was less common among stakeholders who identified as Contractor/Software Developers and Data Broker/Aggregators.
+  * What are your organization’s primary challenges with sharing TIM data? (Select up to 3)
+	* Data accuracy or completeness issues (55%)
+	* Lack of integration/consistency among multiple systems (49%)
+	* Timeliness of available data (i.e., lack of real-time data) (38%)
+	* Common/standard format for reporting data elements (35%)
+	* Multiple data sources without unique identifier (28%)
+	* Data privacy or proprietary system limitations (22%)
+	* Lack of buy-in or required skills (15%)
+	* Other (6%)
+	  * Other comments from the chat:
+	  * Includes collecting data that needs to be corrected manually (location, incident description, etc.). Integration with multiples can mean prioritizing or "trusting" one more than the other.
+	  * Geolocation of incidents can be a challenge
+	  * Everyone wants it in their own proprietary format or a format that no one else uses.
+	  * Sources and structures are not an issue for RIITS because it is a technical issue. The main issue is it creates a very complex organizational structure that is hard to find the personnel time to explain and consolidate into a central system.
+	  * There has been interest from agencies to create a TIM feed, but it has not been funded/prioritized 
+  * Use cases: What is the primary viable use case or benefit of exchanging TIM data using a common specification for your organization? (Single choice)
+	* Providing accurate and real-time information to travelers (e.g., rerouting and detours (35%)
+	* Improve safety impacts of traffic incidents (e.g., secondary crash or responder struck-by) (30%)
+	* Improving incident response planning, resource management, and coordination activities (23%)
+	* Enabling integration of automated vehicles on roadways (6%)
+	* Improving navigation and HD mapping information (5%)
+	* Other (0%)
+  * Final thoughts – write in: What is preventing your organization from achieving its TIM data sharing/using objectives? Did we miss anything?
+	* Russell Holt (RIDOT)- What is the level of standardization from the Federal level that should go into this? As a smaller DOT less experienced with data, my preference would be for it to be heavy on the federal. We would appreciate that, however, other states who are more advanced might have different opinions because they have done things their own way and have their own legal battles, political considerations, - that's part of the challenge right? Every DOT is different. I just hope we get there with standardization because it comes down to that with data sharing. 
+	  * The level of federalization of standardization that goes into developing specifications will have to be planned and considered. This will also apply to the long-term stewardship of not only the specifications but also the associated infrastructure for sharing and disseminating the data. This will all have to be planned in the next stages of this effort. Obviously, USDOT wants that to be stakeholder-driven as well because the implications are far-ranging.
+	* Eli Sherer (GEWI)- In some ways, it is less about finding a unique standard, but instead whether any agencies already have a standard. How many of the agencies on here do not have any standard that they are using? Maybe a free text or a file that you ship off to somebody that is handwritten with your own abbreviations, because the character limits, etc. For example, one of the tumultuous questions from the WZDx meetings was about the different terms for the center-to-turn lane (when the road has two lanes and a lane in the middle that can go in either direction, depending on which way you are going). There was this huge question about different terminology, which can all be boiled down to coding. How many agencies have avoided using standards up to this point, because you do not think that a standard fits your own needs?
 
 
 
