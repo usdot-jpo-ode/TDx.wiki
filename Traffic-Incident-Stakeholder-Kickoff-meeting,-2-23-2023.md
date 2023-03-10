@@ -1,17 +1,11 @@
 ## Meeting information
-**Subject:** Work Zone Data Working Group (WZDWG) Semi-Annual meeting  
-**Date and Time:** July 25, 2022, 12:00pm-2:30pm EDT  
+**Subject:** Transportation Incident Management Data Exchange (TIMDx) Stakeholder Kickoff Meeting   
+**Date and Time:** February 23, 2023, 1:00pm-2:00pm EDT  
 **Location:** Virtual (Zoom)  
 
-The slides from this meeting are available [here](https://public.huddle.com/b/Xvorkk/index.html).
+The slides from this meeting are available [here](https://public.huddle.com/b/ogaROY/index.html).
 
-The recording of this meeting is available [here](https://public.huddle.com/b/gWPLnB/index.html).
-
-### Purpose
-* Provide updates on the WZDWG subgroups’ progress in working towards publication of WZDx Specification version 4.1 over the past eight months
-* Facilitate discussion on the near-term action items for the WZDWG membership
-* Provide updates on the future of WZDx and the Connected Work Zones standardization process
-* Learn about currently available and forthcoming WZDx data feeds
+The recording of this meeting is available [here](https://public.huddle.com/b/wGYYkW/index.html).
 
 ### Agenda
 * Welcome and meeting goals
@@ -21,10 +15,17 @@ The recording of this meeting is available [here](https://public.huddle.com/b/gW
 * Participant feedback and discussion
 * Conclusion and next steps
 
-## Discussion Summary
+## Key Notes and Discussion Topics
+* This is the first public meeting of the USDOT’s new project: Transportation Incident Management Data Exchange (TIMDx). This effort will build off the open specification development process used for the Work Zone Data Exchange (WZDx) but focus on incident management and response.
+* FHWA and ITS JPO are conscientious of how data exchanges and standards affect the broader ecosystem of data and information, as well as the evolution of the next generation transportation system. USDOT is thinking in terms of a national digital infrastructure that drives and affects transportation.
+  * The data specifications will be a framework for managing disruptions across the board.
+  * We are looking to expand what we learned from the WZDx into the areas of traffic incidents and emergency management, as well as responding to road weather events.
+  * There are a lot of parallel, but there are also a fair number of differences in how we generate information describing those events in a specification.
+  * The key focus of our project is figuring out the framework of all the associated business processes through which this data is created and fed into agency systems, as well as how that is then sent back to stakeholders. We are looking at a concept of operations for the broader managing of disruptions for traffic operations.
+* Poll on demographics results:
+  * Half state and local agencies; contractor or software developer was next highest category
+  * Most attendees had participated in WZDWG activities, although there were new participants across almost all stakeholder types.
 
-### Sign-in and Welcome
-* Nate Deshmukh-Towery opened the meeting and went through the housekeeping/agenda items, and with the 2 initial polling questions.
 
 ### WZDx Updates & News
 * Adam Graham highlighted the growth of the WZDx effort through recently compiled metrics.
